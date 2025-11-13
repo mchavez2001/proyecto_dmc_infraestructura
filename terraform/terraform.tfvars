@@ -1,0 +1,27 @@
+location = "East US"
+tags = {
+  Environment = "Desarrollo"
+  Department  = "TI"
+  Clase       = "DMC"
+}
+// RESOURCE GROUP 01------------------------------- 
+rg_01_name = "rg-mchavez-dev-eastus2-001"
+
+// Environments(cae)
+cae_01_name             = "cae-mchavez-dev-eastus2-001"
+cae_01_workload_profile = "Consumption"
+
+// Container Apps(ca)
+aca_01_name = "ca-mchavez-dev-eastus2-001"
+
+/* //identity 
+
+identity_01_name = "id-mchavez-dev-eastus2-001"
+
+//Keyvault
+
+kv_01_name             = "kvqm3deveastus2001"
+kv_pep_aca_01_name     = "pep-mchavez-dev-eastus2-001"
+kv_pep_aca_01_name_nic = "pep-mchavez-dev-eastus2-001-nic" */
+
+
